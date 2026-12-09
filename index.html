@@ -10,6 +10,8 @@
         body{
             height: auto;
             width: auto;
+            margin: 0;
+            padding: 16px;
             display: flex;
             flex-direction: row;
             align-items: center;
@@ -25,8 +27,8 @@
             border: solid black 1;
         }
         .main{
-            height: 500px;
-            width: 500px;
+            height: 100%;
+            max-width: 420px;
             position: absolute;
             
             display: flex;
@@ -35,6 +37,9 @@
             align-items: center;
         }
         .main1{
+            width: 100%;
+            max-width: 300px;
+
             display: flex;
             flex-direction: column;
             gap: 30px;
